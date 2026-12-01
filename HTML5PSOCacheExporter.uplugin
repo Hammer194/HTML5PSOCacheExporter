@@ -1,0 +1,22 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "HTML5 PSO Cache Exporter",
+	"Description": "Adds a floating HTML5 button to save and download CollectedPSOs files in non-shipping builds.",
+	"Category": "Rendering",
+	"CreatedBy": "Custom",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "HTML5PSOCacheExporter",
+			"Type": "Runtime",
+			"LoadingPhase": "PostEngineInit",
+			"PlatformAllowList": [
+				"HTML5"
+			]
+		}
+	]
+}
